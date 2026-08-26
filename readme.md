@@ -25,8 +25,8 @@ I grew up skipping school to watch PC repairs, broke open laptops, built a Hacki
 I run a home server on my old college laptop with a broken screen. It runs Ubuntu Server and hosts:
 
 - **Jellyfin** — media streaming
-- **Sonarr / Radarr / Prowlarr** — media automation
-- **Navidrome** — music streaming
+- **Sonarr / Radarr / Prowlarr / Seerr** — media automation
+- **Navidrome / Feishin** — music streaming
 - **Immich** — photo backup
 - **Caddy** — reverse proxy, behind a Cloudflare Tunnel with Authelia for auth
 
