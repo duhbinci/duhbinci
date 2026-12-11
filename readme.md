@@ -48,7 +48,7 @@ New stuff always in the works, though I've spent more time building and maintain
 ---
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=kshitizwagle&theme=aura-dark&hide_border=true&background=15141B&ring=A277FF&fire=A277FF&currStreakLabel=A277FF" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=duhbinci&theme=aura-dark&hide_border=true&background=15141B&ring=A277FF&fire=A277FF&currStreakLabel=A277FF" alt="GitHub Streak" />
 </p>
 
 ---
